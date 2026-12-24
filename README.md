@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-15 · 28 次提交 · **千界花园 N3 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-audit-live/commits/main) · **千界花园 N3 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 回答「J1/J4 协议对真实文献主张是否有效」——选一篇已发表文献，跑完整审计流程。
 
@@ -22,7 +22,7 @@
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
-**花园运营层**：[状态登记](https://github.com/yimeng2026/garden-registry) · [证据链（已归档→registry）](https://github.com/yimeng2026/garden-registry) · [自我审计（已归档→registry）](https://github.com/yimeng2026/garden-registry) · [总索引](https://github.com/yimeng2026/garden-index)
+**花园运营层**：[状态登记](https://github.com/YIMENGLAOSHI/garden-registry) · [证据链（已归档→registry）](https://github.com/YIMENGLAOSHI/garden-registry) · [自我审计（已归档→registry）](https://github.com/YIMENGLAOSHI/garden-registry) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
 
 ## 状态与许可
 
@@ -62,15 +62,15 @@ CI 另有 structure 与 ledger validation 两步，见 `.github/workflows/ci.yml
 
 ## 🔗 关联项目
 
-`docs/复用矩阵.md` 列出的复用对象（编号→仓库映射取自 [garden-index](https://github.com/yimeng2026/garden-index)）：
+`docs/复用矩阵.md` 列出的复用对象（编号→仓库映射取自 [garden-index](https://github.com/YIMENGLAOSHI/garden-index)）：
 
 | 项目 | 关系 |
 |---|---|
-| [garden-stage-gate](https://github.com/yimeng2026/garden-stage-gate) | G0 模板 |
-| [garden-benchmark](https://github.com/yimeng2026/garden-benchmark) | H2 schema |
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | H9 登记 |
-| [garden-medfalsify](https://github.com/yimeng2026/garden-medfalsify) | J1 协议 |
-| [garden-baserate](https://github.com/yimeng2026/garden-baserate) | J4 协议 |
-| [garden-meta-audit](https://github.com/yimeng2026/garden-meta-audit) | K4 审计 |
+| [garden-stage-gate](https://github.com/YIMENGLAOSHI/garden-stage-gate) | G0 模板 |
+| [garden-benchmark](https://github.com/YIMENGLAOSHI/garden-benchmark) | H2 schema |
+| [garden-null-registry](https://github.com/YIMENGLAOSHI/garden-null-registry) | H9 登记 |
+| [garden-medfalsify](https://github.com/YIMENGLAOSHI/garden-medfalsify) | J1 协议 |
+| [garden-baserate](https://github.com/YIMENGLAOSHI/garden-baserate) | J4 协议 |
+| [garden-meta-audit](https://github.com/YIMENGLAOSHI/garden-meta-audit) | K4 审计 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
